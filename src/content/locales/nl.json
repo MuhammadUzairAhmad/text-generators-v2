@@ -1,24 +1,24 @@
 {
   "common": {
     "siteName": "TextGenerators.online",
-    "brandTagline": "Browser-First Typografiestudio · 7 Talen",
+    "brandTagline": "Gratis Online Typografie- & Teksttools · 7 Talen",
     "skipToContent": "Naar inhoud springen",
     "comingSoon": "Binnenkort",
+    "sevenLanguagesBadge": "7 Talen",
     "language": "Taal",
     "selectLanguage": "Selecteer taal",
     "chooseLanguageTitle": "Choose Language / اختر اللغة",
     "backToHome": "Terug naar home",
-    "readMore": "Lees meer",
     "copy": "Kopiëren",
     "copied": "Gekopieerd",
     "privacyBadge": "100% privacy in je browser · Geen teksttracking",
     "notFoundTitle": "Pagina niet gevonden",
     "notFoundHeading": "Deze pagina kon niet worden gevonden.",
-    "notFoundDescription": "We lanceren TextGenerators.online in wekelijkse fases. Bekijk de routekaart op de homepagina of neem contact op."
+    "notFoundDescription": "Bekijk onze aankomende gratis Unicode-tekstgenerators en handtekeningtools of neem contact op."
   },
   "nav": {
     "home": "Home",
-    "roadmap": "Routekaart",
+    "tools": "Tools",
     "about": "Over ons",
     "privacy": "Privacy",
     "contact": "Contact",
@@ -29,156 +29,273 @@
   "footer": {
     "description": "Gratis browsergebaseerde typografietools, Unicode-stijlen en handgeschreven handtekeningen in 7 talen.",
     "navigationTitle": "Pagina's",
-    "rolloutTitle": "Geplande Uitrol",
-    "rolloutItems": [
-      "Fase 1 · Basis & Indexering (Live)",
-      "Fase 2 · Unicode & Sierstijlen",
-      "Fase 3 · Vet, Cursief & Script",
-      "Fase 4 · Glitch & Cursed Studio",
-      "Fase 5 · Handtekeningen & Hashtags",
-      "Fase 6 · Meertalige Blog"
-    ],
-    "ctaEyebrow": "Blijf verbonden",
-    "ctaHeading": "Een verzoek voor een lettertype of feedback?",
-    "ctaDescription": "Laat ons weten welke teksttools of taalfuncties je als eerste wilt zien in onze wekelijkse updates.",
+    "ctaEyebrow": "Deel je ideeën",
+    "ctaHeading": "Op zoek naar een specifiek lettertype of tekststijl?",
+    "ctaDescription": "Laat ons weten welke teksttools of lettertypen het beste bij jouw berichten, bio's of ontwerpen passen.",
     "ctaButton": "Neem contact op",
     "rights": "Alle rechten voorbehouden.",
-    "browserNote": "Lokale typografie-engine · Geen serveropslag"
+    "browserNote": "Werkt direct in je browser · Jouw tekst blijft privé"
   },
   "home": {
-    "metaTitle": "TextGenerators.online — Meertalige Typografie & Tekststudio",
-    "metaDescription": "TextGenerators.online lanceert browsergebaseerde Unicode-tekstgenerators, glitch-studio's en handtekeningtools in 7 talen.",
-    "keywords": ["TextGenerators.online", "Tekstgenerator", "Unicode-stijlen", "Handtekening Generator"],
-    "eyebrow": "TextGenerators.online · Lancering in 7 Talen",
+    "metaTitle": "TextGenerators.online — Gratis Online Tekst- & Typografietools",
+    "metaDescription": "TextGenerators.online brengt gratis Unicode-tekstconverters, sierstijlen, glitch-effecten en handtekeningtools in 7 talen.",
+    "keywords": [
+      "TextGenerators.online",
+      "Tekstgenerator",
+      "Unicode-stijlen",
+      "Handtekening Generator"
+    ],
+    "eyebrow": "Gratis Online Teksttools · 7 Talen",
     "headlineTop": "Mooie woorden.",
     "headlineAccent": "Zorgvuldig gestyled.",
-    "intro": "We bouwen aan een snelle, privacyvriendelijke suite van Unicode-tekstconverters, glitch-effecten en handgeschreven handtekeningen—stap voor stap gelanceerd in 7 talen.",
-    "primaryCta": "Bekijk routekaart",
+    "intro": "Zet gewone woorden om in vette, cursieve, sierlijke of glitch-tekst en maak strakke handtekeningen—gratis, privé en binnenkort beschikbaar in 7 talen.",
+    "primaryCta": "Bekijk aankomende tools",
     "secondaryCta": "Contact",
-    "heroHighlightLabel": "Lanceringspreview",
-    "heroHighlightTitle": "11 Tools · 7 Talen",
-    "heroPreviewEyebrow": "Binnenkort · Interactieve preview",
-    "heroPreviewTitle": "Directe Unicode & Handtekening Suite",
-    "heroPreviewSubtitle": "Geen accounts. Geen uploads. Werkt volledig lokaal in je browsertabblad.",
+    "heroHighlightLabel": "Binnenkort",
+    "heroHighlightTitle": "11 Gratis Tools",
+    "heroPreviewEyebrow": "Voorvertoning",
+    "heroPreviewTitle": "Directe Unicode & Handtekeningen",
     "heroPreviewSamples": [
-      { "label": "Serif Vet", "value": "𝐓𝐞𝐱𝐭𝐆𝐞𝐧𝐞𝐫𝐚𝐭𝐨𝐫𝐬.𝐨𝐧𝐥𝐢𝐧𝐞" },
-      { "label": "Cursief Script", "value": "𝒞𝒶𝓇ℯ𝒻𝓊𝓁𝓁𝓎 𝒮𝓉𝓎𝓁ℯ𝒹" },
-      { "label": "Kadertekst", "value": "【Ｗｅｅｋｌｙ　Ｒｏｌｌｏｕｔ】" }
+      {
+        "label": "Serif Vet",
+        "value": "𝐓𝐞𝐱𝐭𝐆𝐞𝐧𝐞𝐫𝐚𝐭𝐨𝐫𝐬.𝐨𝐧𝐥𝐢𝐧𝐞"
+      },
+      {
+        "label": "Cursief Script",
+        "value": "𝒞𝒶𝓇ℯ𝒻𝓊𝓁𝓁𝓎 𝒮𝓉𝓎𝓁ℯ𝒹"
+      },
+      {
+        "label": "Kadertekst",
+        "value": "【Ｓｔｙｌｉｓｈ　Ｔｅｘｔ】"
+      }
     ],
-    "roadmapEyebrow": "Gefaseerde Uitrol",
-    "roadmapTitle": "Aankomende tools",
-    "roadmapDescription": "Tools worden week na week toegevoegd na de basisindexering.",
-    "phaseNotice": "Fase 1 is live voor indexering in 7 talen. Interactieve tools openen wekelijks vanaf Fase 2.",
-    "tools": {
-      "textStyles": { "title": "100+ Tekststijlen Converter", "description": "158 wiskundige, omkaderde en decoratieve Unicode-alfabetten om direct te kopiëren." },
-      "fancyText": { "title": "Fancy Tekst Generator", "description": "88 sierstijlen, vleugelframes, kaomoji en gaming-clantags met meertalige zoekfunctie." },
-      "bracket": { "title": "Haakjes & Omkaderde Tekst", "description": "26 tekensets met Japanse en geometrische haakjes plus 6 ASCII-banners." },
-      "bold": { "title": "Vette Tekst Generator", "description": "Speciale werkruimte voor vette Unicode-letters voor sociale media en bio's." },
-      "italic": { "title": "Cursieve Tekst Generator", "description": "Directe schuine en cursieve Unicode-typografie voor bijschriften en notities." },
-      "smallCaps": { "title": "Kleinkapitaal Generator", "description": "Zet kleine letters om in strakke kleinkapitalen voor gebruikersnamen en koppen." },
-      "cursive": { "title": "Handschrift Tekst Generator", "description": "Vloeiende Unicode-scriptstijlen voor profielen, titels en berichten." },
-      "glitch": { "title": "Glitch Tekst Generator", "description": "Taalbewuste diakritische tekens plus lokale geanimeerde GIF-export." },
-      "cursed": { "title": "Cursed Tekst Generator", "description": "12 horror- en Zalgo-presets met intensiteitsregelaars en richtingopties." },
-      "signature": { "title": "Handtekening Generator", "description": "62 lokaal gehoste lettertypen en een tekencanvas met transparante PNG-export." },
-      "hashtag": { "title": "Hashtag Generator", "description": "Lokale trefwoordextractor met #CamelCase-opmaak en 30 niche-pakketten." }
+    "toolsEyebrow": "Binnenkort beschikbaar",
+    "toolsTitle": "Ontdek onze aankomende tools",
+    "toolsDescription": "Kopieerbare Unicode-lettertypen, creatieve teksteffecten en handgeschreven handtekeningen.",
+    "toolsNotice": "We leggen de laatste hand aan onze complete collectie gratis tekst- en handtekeningtools in 7 talen. Bekijk hieronder wat eraan komt.",
+    "categories": {
+      "unicode": "Unicode-stijlen",
+      "social": "Bio & Social",
+      "frames": "Kaders & Haakjes",
+      "effects": "Teksteffecten",
+      "signatures": "Handtekeningen"
     },
-    "principlesEyebrow": "Onze aanpak",
-    "principlesTitle": "Eenvoudig en privé ontworpen",
-    "principlesDescription": "Elke fase voldoet aan vier vaste kwaliteitsnormen voordat deze live gaat.",
+    "tools": {
+      "textStyles": {
+        "title": "100+ Tekststijlen Converter",
+        "description": "Zet tekst om in 158 wiskundige, omkaderde en decoratieve Unicode-stijlen om overal te plakken."
+      },
+      "fancyText": {
+        "title": "Fancy Tekst Generator",
+        "description": "88 sierstijlen, vleugelframes, kaomoji en gaming-clantags voor opvallende profielen."
+      },
+      "bracket": {
+        "title": "Haakjes & Omkaderde Tekst",
+        "description": "Verpak namen en titels in 26 Japanse of geometrische haakjes en ASCII-kaders."
+      },
+      "bold": {
+        "title": "Vette Tekst Generator",
+        "description": "Laat koppen, bijschriften en aankondigingen opvallen met strakke vette Unicode-letters."
+      },
+      "italic": {
+        "title": "Cursieve Tekst Generator",
+        "description": "Maak in één klik schuine en cursieve Unicode-typografie voor citaten en bio's."
+      },
+      "smallCaps": {
+        "title": "Kleinkapitaal Generator",
+        "description": "Zet kleine letters om in strakke kleinkapitalen voor gebruikersnamen en koppen."
+      },
+      "cursive": {
+        "title": "Handschrift Tekst Generator",
+        "description": "Geef berichten en titels een vloeiende handgeschreven uitstraling met Unicode."
+      },
+      "glitch": {
+        "title": "Glitch Tekst Generator",
+        "description": "Voeg beheerste glitch-effecten toe aan Latijnse, Cyrillische, Arabische en Chinese tekst en exporteer GIF's."
+      },
+      "cursed": {
+        "title": "Cursed Tekst Generator",
+        "description": "Maak griezelige Zalgo-tekst met 12 presets voor gaming-tags en verhalen."
+      },
+      "signature": {
+        "title": "Handtekening Generator",
+        "description": "Typ je naam in 62 echte handschriftlettertypen of teken zelf een transparante PNG."
+      },
+      "hashtag": {
+        "title": "Hashtag Generator",
+        "description": "Maak van teksten schone #CamelCase-hashtags met limiethulpen voor Instagram en TikTok."
+      }
+    },
+    "principlesEyebrow": "Waarom TextGenerators",
+    "principlesTitle": "Eenvoudig, snel en gebouwd voor dagelijks schrijven",
+    "principlesDescription": "Doordachte typografietools gericht op snelheid, helderheid en jouw privacy.",
     "principles": [
-      { "title": "Privacy in de browser", "description": "Je teksten, namen en tekeningen blijven in je browsertabblad." },
-      { "title": "7 Talen Gelijkwaardig", "description": "Volledige ondersteuning voor EN, NL, ES, FR, RU, ZH en RTL Arabisch." },
-      { "title": "Beheerste Uitrol", "description": "Eerst een schone basisindexering, daarna elke week gecontroleerde tools." },
-      { "title": "Geen Overbodige Ballast", "description": "Snelle statische pagina's, eigen lettertypen en heldere typografie." }
+      {
+        "title": "Privé ontworpen",
+        "description": "Je teksten, namen en handtekeningen blijven in je browsertabblad en worden nooit opgeslagen."
+      },
+      {
+        "title": "Klaar om te plakken",
+        "description": "Werkt probleemloos op Instagram, TikTok, Discord, X, WhatsApp en blogs met behoud van emoji's."
+      },
+      {
+        "title": "7 Talen & RTL",
+        "description": "Volledig afgestemd op Engels, Nederlands, Spaans, Frans, Russisch, Chinees en Arabisch (RTL)."
+      },
+      {
+        "title": "Gratis & Direct",
+        "description": "Geen registratie, geen rommel—gewoon snelle tools voor desktop en mobiel."
+      }
     ],
-    "aboutEyebrow": "Over het project",
-    "aboutHeadingLine1": "Heldere typografie.",
+    "aboutEyebrow": "Over TextGenerators",
+    "aboutHeadingLine1": "Expressieve typografie.",
     "aboutHeadingLine2": "Zonder ruis.",
-    "aboutSummary": "TextGenerators.online biedt rustige, overzichtelijke interfaces waar elke tool lokaal in je browser draait zonder registratie of verborgen tracking.",
+    "aboutSummary": "TextGenerators.online is een gratis verzameling browsertools voor tekststyling en handtekeningen, gemaakt voor makers, schrijvers en dagelijks gebruik.",
     "aboutCta": "Meer over ons"
   },
   "about": {
-    "metaTitle": "Over TextGenerators.online",
-    "metaDescription": "Ontdek hoe TextGenerators.online lokale Unicode-teksttools en handtekeninggenerators bouwt in 7 talen.",
-    "keywords": ["Over TextGenerators.online", "Browser Teksttools"],
+    "metaTitle": "Over TextGenerators.online — Gratis Tekst- & Handtekeningtools",
+    "metaDescription": "Ontdek TextGenerators.online: gratis, privé browsertools voor Unicode-tekststijlen, glitch-effecten en handgeschreven handtekeningen.",
+    "keywords": [
+      "Over TextGenerators.online",
+      "Gratis Teksttools"
+    ],
     "eyebrow": "Over ons",
     "titleTop": "Eenvoudige tools.",
-    "titleAccent": "Zorgvuldig gebouwd.",
-    "intro1": "TextGenerators.online is een browsergebaseerd typografieplatform dat alledaagse tekst omzet in Unicode-stijlen, glitch-effecten en handgeschreven handtekeningen.",
-    "intro2": "We rollen alle tools in wekelijkse fases uit in 7 talen, te beginnen met een snelle en schone basis.",
-    "handNote": ["Nuttige tools", "voor iedereen", "gebouwd."],
-    "capabilitiesEyebrow": "Wat eraan komt",
+    "titleAccent": "Gemaakt voor jouw woorden.",
+    "intro1": "TextGenerators.online is een typografiestudio in je browser waarmee je in seconden tekst kunt stylen, opvallende bio's maakt en strakke handtekeningen ontwerpt.",
+    "intro2": "Of je nu vette Unicode-tekst nodig hebt of een transparante PNG-handtekening, alles werkt direct in je browser zonder account.",
+    "handNote": [
+      "Handige tools",
+      "voor alledaagse",
+      "woorden."
+    ],
+    "capabilitiesEyebrow": "Wat je kunt maken",
     "capabilities": [
-      { "title": "Unicode-stijlen", "description": "158+ kopieerbare stijlen die URL's en emoji's netjes behouden." },
-      { "title": "Beheerste Glitch", "description": "Slimme diakritische engines voor Latijn, Cyrillisch, Arabisch en Chinees." },
-      { "title": "Echte Handtekeningen", "description": "62 open-source lettertypen en een tekencanvas met PNG-export." },
-      { "title": "7 Talen & RTL", "description": "Lokale routes, metadata en volledige RTL-ondersteuning voor Arabisch." }
+      {
+        "title": "Unicode-lettertypen",
+        "description": "158+ kopieerbare stijlen die links en emoji's netjes intact houden."
+      },
+      {
+        "title": "Glitch & Effecten",
+        "description": "Slimme teksteffecten voor Latijn, Cyrillisch, Arabisch en Chinees plus GIF-export."
+      },
+      {
+        "title": "Handgeschreven Handtekeningen",
+        "description": "62 echte handschriftlettertypen en een tekencanvas voor transparante PNG's."
+      },
+      {
+        "title": "7 Talen & RTL",
+        "description": "Volledige ondersteuning voor Engels, Nederlands, Spaans, Frans, Russisch, Chinees en Arabisch."
+      }
     ],
-    "approachEyebrow": "Uitrolplan",
-    "approachSub": "Van basis naar volledige studio.",
-    "approach": [
-      { "title": "Fase 1 · Basisindex", "description": "Home, Over ons, Privacy en Contact live in 7 talen." },
-      { "title": "Fase 2–3 · Stijltools", "description": "100+ Tekststijlen, Fancy/Haakjes en gerichte stijlpagina's." },
-      { "title": "Fase 4 · Effecten & GIF", "description": "Glitch & Cursed studio's met lokale GIF-export." },
-      { "title": "Fase 5–6 · Handtekeningen & Blog", "description": "Handtekeningen, Hashtags en meertalige typografiegidsen." }
-    ],
-    "standardsEyebrow": "Privacy & Transparantie",
-    "standardsTitle": "Alles draait lokaal in je browser",
-    "standardsBody": "Unicode-conversie, GIF-frames en handtekeningen worden op je eigen apparaat verwerkt zonder account of tekstopslag op servers.",
+    "standardsEyebrow": "Privacy & Vertrouwen",
+    "standardsTitle": "Alles blijft in je browser",
+    "standardsBody": "Tekstconversie en handtekeningen worden lokaal op je eigen apparaat uitgevoerd. Geen account nodig en we bewaren niets.",
     "standardsCta": "Lees Privacybeleid"
   },
   "privacy": {
     "metaTitle": "Privacybeleid — TextGenerators.online",
-    "metaDescription": "Hoe TextGenerators.online omgaat met lokale verwerking, contactberichten en privacy.",
-    "keywords": ["TextGenerators.online Privacybeleid", "Lokale verwerking"],
-    "eyebrow": "Privacy · Bijgewerkt november 2026",
+    "metaDescription": "Hoe TextGenerators.online je privacy beschermt met 100% lokale verwerking in de browser.",
+    "keywords": [
+      "TextGenerators.online Privacybeleid",
+      "Lokale verwerking"
+    ],
+    "eyebrow": "Privacy · Bijgewerkt december 2026",
     "title": "Privacy, in gewone taal.",
-    "intro": "Jouw woorden blijven van jou. Deze pagina legt uit hoe TextGenerators.online met gegevens omgaat.",
-    "handNote": ["Jouw tekst", "blijft in je", "browsertab."],
-    "summaryEyebrow": "Samenvatting",
+    "intro": "Jouw woorden zijn van jou. Hier leggen we helder uit hoe TextGenerators.online omgaat met tekst, voorkeuren en berichten.",
+    "handNote": [
+      "Jouw tekst",
+      "blijft in je",
+      "browsertab."
+    ],
+    "summaryEyebrow": "In het kort",
     "summaryRows": [
-      { "topic": "Ingevoerde tekst & handtekeningen", "policy": "Lokaal verwerkt in de browser; nooit naar een server gestuurd." },
-      { "topic": "Accounts & tracking", "policy": "Geen accounts, geen advertentietrackers en geen gegevensverkoop." },
-      { "topic": "Contactberichten", "policy": "Alleen gebruikt om je bericht te lezen en te beantwoorden." },
-      { "topic": "Hostinglogs", "policy": "Standaard verbindingslogs beheerd door de webhost." }
+      {
+        "topic": "Ingevoerde tekst & handtekeningen",
+        "policy": "Lokaal verwerkt op je apparaat; nooit verzonden of opgeslagen op een server."
+      },
+      {
+        "topic": "Accounts & tracking",
+        "policy": "Geen accounts, geen advertentietrackers en geen verkoop van gegevens."
+      },
+      {
+        "topic": "Contactberichten",
+        "policy": "Alleen gebruikt om je bericht te lezen en te beantwoorden."
+      },
+      {
+        "topic": "Hosting",
+        "policy": "Standaard beveiligde serverlogs beheerd door onze webhost."
+      }
     ],
     "sections": [
-      { "heading": "1. Lokale browserverwerking", "paragraphs": ["Alle tekstconverters, glitch-generators en handtekeningtools draaien 100% lokaal in je browsertabblad."] },
-      { "heading": "2. Voorkeuren op je apparaat", "paragraphs": ["Eventuele favorieten in latere fases worden uitsluitend lokaal opgeslagen in localStorage en zijn altijd te wissen."] },
-      { "heading": "3. Contactverzoeken", "paragraphs": ["Berichten naar contact@textgenerators.online worden alleen gebruikt om te reageren op jouw vraag."] },
-      { "heading": "4. Hosting & eigen lettertypen", "paragraphs": ["Lettertypen worden lokaal met de site meegeleverd zonder trackers van derden."] },
-      { "heading": "5. Wijzigingen", "paragraphs": ["Bij nieuwe functies werken we dit beleid vooraf bij."] }
+      {
+        "heading": "1. Je tekst blijft op je apparaat",
+        "paragraphs": [
+          "Alle tekstconverters en handtekeningtools draaien lokaal in je browsertabblad. Je invoer verlaat je apparaat niet."
+        ]
+      },
+      {
+        "heading": "2. Voorkeuren & favorieten",
+        "paragraphs": [
+          "Optionele favorieten worden uitsluitend in je eigen browseropslag bewaard en zijn altijd te wissen."
+        ]
+      },
+      {
+        "heading": "3. Contactverzoeken",
+        "paragraphs": [
+          "Berichten naar contact@textgenerators.online worden alleen gebruikt om te antwoorden."
+        ]
+      },
+      {
+        "heading": "4. Websitelevering & lettertypen",
+        "paragraphs": [
+          "Onze lettertypen worden direct meegeleverd zonder trackers van derden."
+        ]
+      },
+      {
+        "heading": "5. Wijzigingen",
+        "paragraphs": [
+          "Als functies veranderen hoe gegevens worden verwerkt, werken we deze pagina vooraf bij."
+        ]
+      }
     ]
   },
   "contact": {
     "metaTitle": "Contact — TextGenerators.online",
-    "metaDescription": "Vragen, stijlverzoeken of feedback? Neem contact op met TextGenerators.online.",
-    "keywords": ["Contact TextGenerators.online", "Feedback"],
+    "metaDescription": "Een stijlverzoek, tool-idee of vraag voor TextGenerators.online? Stuur ons gerust een bericht.",
+    "keywords": [
+      "Contact TextGenerators.online",
+      "Feedback"
+    ],
     "eyebrow": "Contact",
     "title": "Laten we praten.",
-    "subtitle": "Vragen, stijlverzoeken of vroege feedback.",
-    "intro": "Mail ons rechtstreeks of stuur hieronder een kort bericht terwijl we onze tools per fase uitrollen.",
-    "handNote": ["Ideeën,", "verzoeken,", "feedback."],
+    "subtitle": "Vragen, stijlsuggesties of feedback.",
+    "intro": "Heb je een idee voor een nieuwe tekststijl, tool of taalverbetering? Mail ons of stuur hieronder een bericht.",
+    "handNote": [
+      "Ideeën,",
+      "verzoeken,",
+      "feedback."
+    ],
     "directTitle": "Directe e-mail",
-    "availability": "Actief tijdens de gefaseerde lancering in 7 talen",
-    "replyTime": "Meestal binnen 1–2 werkdagen",
+    "availability": "Ondersteuning voor makers & lezers in 7 talen",
+    "replyTime": "Meestal reactie binnen 1–2 werkdagen",
     "writeEmail": "Stuur een e-mail",
     "copyEmail": "Kopieer e-mailadres",
     "emailCopied": "E-mailadres gekopieerd",
     "formTitle": "Stuur een bericht",
-    "formSubtitle": "Laat weten welke tool of stijl we als eerste moeten uitbrengen.",
+    "formSubtitle": "Laat weten welke tool of tekststijl jij graag zou zien.",
     "nameLabel": "Jouw naam",
     "namePlaceholder": "Alex Morgan",
     "emailLabel": "E-mailadres",
     "emailPlaceholder": "jij@voorbeeld.nl",
     "subjectLabel": "Onderwerp",
-    "subjectPlaceholder": "Bijv. Stijlverzoek voor Fase 2",
+    "subjectPlaceholder": "Bijv. Lettertype- of toolsuggestie",
     "messageLabel": "Bericht",
-    "messagePlaceholder": "Deel je idee of suggestie...",
+    "messagePlaceholder": "Deel je idee, vraag of feedback...",
     "sendButton": "Verstuur bericht",
-    "sendingButton": "Verzenden...",
     "successTitle": "Bericht voorbereid",
-    "successBody": "Bedankt voor je bericht. Als er nog geen backend is gekoppeld, kun je het ook direct mailen naar contact@textgenerators.online.",
+    "successBody": "Bedankt voor je bericht! Als je mail-app niet vanzelf opende, kun je direct mailen naar contact@textgenerators.online.",
     "sendAnother": "Nog een bericht sturen",
     "validation": {
       "nameRequired": "Vul minimaal 2 tekens in voor je naam.",
@@ -187,12 +304,20 @@
       "messageMin": "Schrijf minimaal 10 tekens in je bericht."
     },
     "paths": {
-      "toolsTitle": "Een tool of stijl aanvragen?",
-      "toolsDescription": "Help mee de planning voor Fase 2–5 vorm te geven:",
-      "toolsBullets": ["Specifieke Unicode-alfabetten of kaders", "Suggesties voor handschriftlettertypen", "Taalverbeteringen in 7 talen"],
-      "partnerTitle": "Samenwerking of technische vragen?",
-      "partnerDescription": "Stuur gerust een kort bericht:",
-      "partnerBullets": ["Toegankelijkheid of browsercompatibiliteit", "Redactionele samenwerkingen", "Algemene vragen over TextGenerators.online"]
+      "toolsTitle": "Een stijl of tool voorstellen?",
+      "toolsDescription": "We horen graag wat makers willen gebruiken:",
+      "toolsBullets": [
+        "Nieuwe Unicode-alfabetten, symbolen of kaders",
+        "Suggesties voor handschriftlettertypen",
+        "Taalverbeteringen in een van de 7 talen"
+      ],
+      "partnerTitle": "Vragen of samenwerking?",
+      "partnerDescription": "Stuur een kort bericht en we reageren snel:",
+      "partnerBullets": [
+        "Vragen over compatibiliteit met apps of apparaten",
+        "Redactionele & typografische samenwerkingen",
+        "Algemene vragen over TextGenerators.online"
+      ]
     }
   }
 }

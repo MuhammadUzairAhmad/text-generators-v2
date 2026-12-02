@@ -8,7 +8,7 @@ When moving a tool from the Home **Upcoming Tools Roadmap** into production duri
 4. **Update Roadmap Status**: Change the tool item in `src/content/roadmap.ts` from `status: "planned"` to `status: "live"` with its live `href`, so the Home page card automatically becomes clickable.
 5. **Navigation & Sitemap**:
    - Add the tool link to `Header` / navigation menu and `Footer`.
-   - Register the tool path in `src/lib/sitemaps.ts` (`CORE_STATIC_PATHS`) so `/sitemaps/static.xml` includes all 7 localized URLs.
+   - Register the tool path in `src/lib/sitemaps.ts` (`CORE_STATIC_PATHS`) so `/sitemap.xml` includes all 7 localized URLs.
    - Add `BreadcrumbList` + `WebApplication` JSON-LD and `hreflang` alternates via `createMetadata()`.
 6. **Verify & Archive Plan**:
    - Run `npm run typecheck`, `npm run lint`, and `npm run build`.

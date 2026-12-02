@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X, ArrowUpRight } from "lucide-react";
 import { Container } from "./container";
+import { BrandLogo } from "./brand-logo";
 import { LanguageSwitcher } from "@/components/i18n/language-switcher";
 import { useI18n } from "@/components/i18n/i18n-provider";
 import { localizePath, stripLocaleFromPath } from "@/lib/i18n/config";
@@ -19,10 +20,10 @@ export function Header() {
 
   const links = [
     {
-      href: "/#roadmap",
-      matchPath: "/__roadmap__",
-      label: dict.nav.roadmap,
-      description: dict.home.roadmapTitle,
+      href: "/#tools",
+      matchPath: "/__tools__",
+      label: dict.nav.tools,
+      description: dict.home.toolsTitle,
     },
     {
       href: "/about/",
@@ -72,14 +73,7 @@ export function Header() {
       )}
 
       <Container className="relative z-20 flex h-[76px] items-center justify-between gap-4 bg-background">
-        <Link
-          href={localizePath("/", locale)}
-          aria-label={`${dict.common.siteName} — ${dict.nav.home}`}
-          className="text-xl font-extrabold tracking-[-.05em] sm:text-2xl"
-          onClick={close}
-        >
-          TEXTGENERATORS<span className="text-primary">.online</span>
-        </Link>
+        <BrandLogo locale={locale} onClick={close} />
 
         <nav
           aria-label="Main navigation"

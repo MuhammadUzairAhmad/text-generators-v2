@@ -15,7 +15,7 @@ import {
 import { Container } from "@/components/layout/container";
 import { SectionHeading } from "@/components/layout/section-heading";
 import { Badge, StatusBadge } from "@/components/ui/badge";
-import { ROADMAP_TOOLS } from "@/content/roadmap";
+import { UPCOMING_TOOLS } from "@/content/roadmap";
 import { cn } from "@/lib/cn";
 import { getLocaleDir, type Locale } from "@/lib/i18n/config";
 import type { SiteDictionary } from "@/lib/i18n/types";
@@ -44,21 +44,21 @@ export function RoadmapSection({
   const rtl = getLocaleDir(locale) === "rtl";
 
   return (
-    <section id="roadmap" className="scroll-mt-6">
+    <section id="tools" className="scroll-mt-6">
       <Container className="border-b border-border py-8">
         <SectionHeading
-          eyebrow={dict.home.roadmapEyebrow}
-          title={dict.home.roadmapTitle}
-          description={dict.home.roadmapDescription}
+          eyebrow={dict.home.toolsEyebrow}
+          title={dict.home.toolsTitle}
+          description={dict.home.toolsDescription}
           isRtl={rtl}
         />
 
         <p className="mb-6 rounded-xl border border-border bg-surface/60 px-4 py-3 text-xs leading-relaxed text-muted-foreground">
-          {dict.home.phaseNotice}
+          {dict.home.toolsNotice}
         </p>
 
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {ROADMAP_TOOLS.map((tool) => {
+          {UPCOMING_TOOLS.map((tool) => {
             const copy = dict.home.tools[tool.id];
             if (!copy) return null;
             const Icon = toolIcons[tool.id] ?? Type;
@@ -91,8 +91,8 @@ export function RoadmapSection({
                 </div>
 
                 <div className="mt-auto flex flex-wrap gap-2 pt-5">
-                  <Badge>{tool.weekBadge}</Badge>
-                  <Badge>7 Languages</Badge>
+                  <Badge>{dict.home.categories[tool.categoryKey]}</Badge>
+                  <Badge>{dict.common.sevenLanguagesBadge}</Badge>
                 </div>
 
                 <span className="mt-4 inline-flex items-center gap-2 text-xs font-medium text-primary">

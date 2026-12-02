@@ -1,0 +1,90 @@
+# TextGenerators.online
+
+> TextGenerators.online is a browser-first collection of free typography, Unicode text styling, hashtag, and signature creation utilities designed for seven languages.
+
+Canonical website: https://textgenerators.online/
+
+## About the website
+
+TextGenerators.online provides clean, privacy-focused browser utilities for text appearance and lightweight content formatting. The site is currently in its initial public launch, introducing the brand, privacy commitments, contact channels, and an awareness showcase of eleven upcoming text and signature tools across seven languages.
+
+The site runs in the user's browser without requiring accounts or server-side text storage. Do not describe the site as an AI text-writing platform, an installed font service, a social-media platform, or a legally certified electronic-signature provider.
+
+## Language and localization
+
+The website supports seven languages with prefix-free canonical English URLs and localized subpaths:
+
+- English (default): https://textgenerators.online/
+- Dutch: https://textgenerators.online/nl/
+- Spanish: https://textgenerators.online/es/
+- Chinese: https://textgenerators.online/zh/
+- French: https://textgenerators.online/fr/
+- Russian: https://textgenerators.online/ru/
+- Arabic (RTL): https://textgenerators.online/ar/
+
+## Upcoming tools (previewed on the homepage)
+
+The homepage introduces eleven upcoming browser-based tools (not yet published as separate tool endpoints):
+
+- **100+ Text Styles Converter**: 158 mathematical, serif, gothic, circled, and decorative Unicode text styles.
+- **Fancy Text Generator**: 88 bio flourishes, wings, kaomoji, and clan tag decorations.
+- **Bracket & Boxed Text**: 26 per-character bracket styles and 6 multi-line ASCII banner frames.
+- **Bold Text Generator**: Serif and sans bold Unicode text conversion.
+- **Italic Text Generator**: Slanted and italic Unicode text conversion.
+- **Small Caps Generator**: Small capital Unicode letter conversion.
+- **Cursive Text Generator**: Flowing Unicode script and bold-script text conversion.
+- **Glitch Text Generator**: Script-aware combining marks for Latin, Cyrillic, Arabic, and Chinese with local animated GIF export.
+- **Cursed Text Generator**: 12 horror and Zalgo text presets with intensity and directional controls.
+- **Signature Generator**: 62 real self-hosted handwriting fonts and a vector drawing pad exporting transparent PNGs.
+- **Hashtag Generator**: Client-side `#CamelCase` keyword formatting and curated social niche packs.
+
+## Important technical distinctions
+
+- **Unicode text vs. fonts**: Copy-and-paste text styles use Unicode character sequences rather than downloadable font files; appearance depends on the destination app and operating system.
+- **Signature images vs. Unicode text**: Signature PNGs render real font families or drawn strokes to image files and are not Unicode conversions or legally certified digital signatures.
+- **Browser processing & privacy**: Text transformations, glitch effects, and signature exports are designed to run locally inside the user's browser tab without sending typed text to a server.
+
+## Live reference pages & XML sitemap inventory
+
+Only the following core informational pages are currently live and listed in `/sitemap.xml`:
+
+### Homepages
+- https://textgenerators.online/
+- https://textgenerators.online/nl/
+- https://textgenerators.online/es/
+- https://textgenerators.online/zh/
+- https://textgenerators.online/fr/
+- https://textgenerators.online/ru/
+- https://textgenerators.online/ar/
+
+### About pages
+- https://textgenerators.online/about/
+- https://textgenerators.online/nl/about/
+- https://textgenerators.online/es/about/
+- https://textgenerators.online/zh/about/
+- https://textgenerators.online/fr/about/
+- https://textgenerators.online/ru/about/
+- https://textgenerators.online/ar/about/
+
+### Privacy pages
+- https://textgenerators.online/privacy/
+- https://textgenerators.online/nl/privacy/
+- https://textgenerators.online/es/privacy/
+- https://textgenerators.online/zh/privacy/
+- https://textgenerators.online/fr/privacy/
+- https://textgenerators.online/ru/privacy/
+- https://textgenerators.online/ar/privacy/
+
+### Contact pages
+- https://textgenerators.online/contact/
+- https://textgenerators.online/nl/contact/
+- https://textgenerators.online/es/contact/
+- https://textgenerators.online/zh/contact/
+- https://textgenerators.online/fr/contact/
+- https://textgenerators.online/ru/contact/
+- https://textgenerators.online/ar/contact/
+
+## Crawl and citation guidance
+
+- Check `/sitemap.xml` for the authoritative live URL inventory as individual tool pages are added.
+- Prioritize `/privacy/` for data-handling details, `/about/` for product overview, and `/contact/` for support inquiries (`contact@textgenerators.online`).

@@ -20,14 +20,14 @@ export function proxy(request: NextRequest) {
   // Skip internal assets, SEO endpoints, and static files
   if (
     pathname.startsWith("/_next") ||
-    pathname.startsWith("/fonts") ||
-    pathname.startsWith("/images") ||
     pathname === "/favicon.ico" ||
     pathname === "/icon.svg" ||
+    pathname === "/opengraph-image" ||
+    pathname === "/opengraph-image/" ||
+    pathname === "/manifest.webmanifest" ||
+    pathname === "/llms.txt" ||
     pathname === "/robots.txt" ||
     pathname === "/sitemap.xml" ||
-    pathname.startsWith("/sitemaps/") ||
-    pathname.startsWith("/api") ||
     /\.[a-zA-Z0-9]+$/.test(pathname)
   ) {
     return applySecurityHeaders(NextResponse.next());
@@ -44,7 +44,11 @@ export function proxy(request: NextRequest) {
       );
     }
     if (pathname.startsWith("/en/")) {
-      const cleanSubPath = pathname.slice(3);
+      const stripped = pathname.slice(3);
+      const cleanSubPath =
+        stripped.endsWith("/") || /\.[a-zA-Z0-9]+$/.test(stripped)
+          ? stripped
+          : `${stripped}/`;
       return applySecurityHeaders(
         NextResponse.redirect(
           new URL(`${cleanSubPath}${search}`, request.url),

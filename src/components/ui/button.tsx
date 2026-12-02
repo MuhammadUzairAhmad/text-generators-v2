@@ -22,7 +22,7 @@ type StyleProps = {
   className?: string;
 };
 
-export function buttonClasses({
+function buttonClasses({
   variant = "primary",
   size = "md",
   className,

@@ -2,6 +2,7 @@ import localFont from "next/font/local";
 import { I18nProvider } from "@/components/i18n/i18n-provider";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
+import { siteUrl } from "@/lib/metadata";
 import { getDictionary } from "@/lib/i18n/dictionaries";
 import LocalizedNotFound from "./[lang]/not-found";
 import "./globals.css";
@@ -38,6 +39,7 @@ const editorial = localFont({
 });
 
 export const metadata = {
+  metadataBase: siteUrl,
   title: "404 — Page Not Found | TextGenerators.online",
   description: "The requested page could not be found.",
   robots: { index: false, follow: false },

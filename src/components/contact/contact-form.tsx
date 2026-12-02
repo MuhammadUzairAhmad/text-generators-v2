@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { CheckCircle2, Loader2, Send, AlertCircle } from "lucide-react";
+import { CheckCircle2, Send, AlertCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/cn";
 import { CONTACT_EMAIL } from "@/lib/site";
@@ -24,7 +24,6 @@ export function ContactForm() {
   const [message, setMessage] = useState("");
   const [honeypot, setHoneypot] = useState("");
   const [errors, setErrors] = useState<FormErrors>({});
-  const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
 
   function validate(): FormErrors {
@@ -38,7 +37,7 @@ export function ContactForm() {
     return next;
   }
 
-  async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
+  function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
     if (honeypot) {
       setSubmitted(true);
@@ -49,50 +48,19 @@ export function ContactForm() {
     setErrors(nextErrors);
     if (Object.keys(nextErrors).length > 0) return;
 
-    setSubmitting(true);
-    try {
-      const apiBase = (process.env.NEXT_PUBLIC_API_URL || "").replace(/\/$/, "");
-      if (apiBase) {
-        const res = await fetch(`${apiBase}/leads`, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            name: name.trim(),
-            email: email.trim(),
-            subject: subject.trim(),
-            message: message.trim(),
-            source: "contact-v2",
-            website_hp: honeypot,
-          }),
-        });
-        if (!res.ok) throw new Error("API rejected submission");
-      } else {
-        // Phase 1 has no backend attached yet: open a pre-filled mailto draft cleanly
-        const mailto = new URL(`mailto:${CONTACT_EMAIL}`);
-        mailto.searchParams.set("subject", subject.trim());
-        mailto.searchParams.set(
-          "body",
-          `Name: ${name.trim()}\nEmail: ${email.trim()}\n\n${message.trim()}`,
-        );
-        window.location.href = mailto.toString();
-      }
-      setSubmitted(true);
-      setName("");
-      setEmail("");
-      setSubject("");
-      setMessage("");
-    } catch {
-      const mailto = new URL(`mailto:${CONTACT_EMAIL}`);
-      mailto.searchParams.set("subject", subject.trim());
-      mailto.searchParams.set(
-        "body",
-        `Name: ${name.trim()}\nEmail: ${email.trim()}\n\n${message.trim()}`,
-      );
-      window.location.href = mailto.toString();
-      setSubmitted(true);
-    } finally {
-      setSubmitting(false);
-    }
+    const mailto = new URL(`mailto:${CONTACT_EMAIL}`);
+    mailto.searchParams.set("subject", subject.trim());
+    mailto.searchParams.set(
+      "body",
+      `Name: ${name.trim()}\nEmail: ${email.trim()}\n\n${message.trim()}`,
+    );
+    window.location.href = mailto.toString();
+
+    setSubmitted(true);
+    setName("");
+    setEmail("");
+    setSubject("");
+    setMessage("");
   }
 
   if (submitted) {
@@ -242,17 +210,13 @@ export function ContactForm() {
       />
 
       <div>
-        <Button type="submit" disabled={submitting} className="w-full sm:w-auto">
-          {submitting ? (
-            <Loader2 size={15} className="animate-spin" aria-hidden />
-          ) : (
-            <Send
-              size={15}
-              className={cn(isRtl && "rotate-180")}
-              aria-hidden
-            />
-          )}
-          <span>{submitting ? c.sendingButton : c.sendButton}</span>
+        <Button type="submit" className="w-full sm:w-auto">
+          <Send
+            size={15}
+            className={cn(isRtl && "rotate-180")}
+            aria-hidden
+          />
+          <span>{c.sendButton}</span>
         </Button>
       </div>
     </form>

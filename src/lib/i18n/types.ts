@@ -1,4 +1,6 @@
-export interface RoadmapToolCopy {
+import type { ToolCategoryKey } from "@/content/roadmap";
+
+interface UpcomingToolCopy {
   title: string;
   description: string;
 }
@@ -9,11 +11,11 @@ export interface SiteDictionary {
     brandTagline: string;
     skipToContent: string;
     comingSoon: string;
+    sevenLanguagesBadge: string;
     language: string;
     selectLanguage: string;
     chooseLanguageTitle: string;
     backToHome: string;
-    readMore: string;
     copy: string;
     copied: string;
     privacyBadge: string;
@@ -23,7 +25,7 @@ export interface SiteDictionary {
   };
   nav: {
     home: string;
-    roadmap: string;
+    tools: string;
     about: string;
     privacy: string;
     contact: string;
@@ -34,8 +36,6 @@ export interface SiteDictionary {
   footer: {
     description: string;
     navigationTitle: string;
-    rolloutTitle: string;
-    rolloutItems: string[];
     ctaEyebrow: string;
     ctaHeading: string;
     ctaDescription: string;
@@ -57,13 +57,13 @@ export interface SiteDictionary {
     heroHighlightTitle: string;
     heroPreviewEyebrow: string;
     heroPreviewTitle: string;
-    heroPreviewSubtitle: string;
     heroPreviewSamples: { label: string; value: string }[];
-    roadmapEyebrow: string;
-    roadmapTitle: string;
-    roadmapDescription: string;
-    phaseNotice: string;
-    tools: Record<string, RoadmapToolCopy>;
+    toolsEyebrow: string;
+    toolsTitle: string;
+    toolsDescription: string;
+    toolsNotice: string;
+    categories: Record<ToolCategoryKey, string>;
+    tools: Record<string, UpcomingToolCopy>;
     principlesEyebrow: string;
     principlesTitle: string;
     principlesDescription: string;
@@ -86,9 +86,6 @@ export interface SiteDictionary {
     handNote: string[];
     capabilitiesEyebrow: string;
     capabilities: { title: string; description: string }[];
-    approachEyebrow: string;
-    approachSub: string;
-    approach: { title: string; description: string }[];
     standardsEyebrow: string;
     standardsTitle: string;
     standardsBody: string;
@@ -132,7 +129,6 @@ export interface SiteDictionary {
     messageLabel: string;
     messagePlaceholder: string;
     sendButton: string;
-    sendingButton: string;
     successTitle: string;
     successBody: string;
     sendAnother: string;

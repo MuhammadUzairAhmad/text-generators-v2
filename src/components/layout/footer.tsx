@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight, Mail, ShieldCheck } from "lucide-react";
 import { GridBackground } from "@/components/ui/grid-background";
 import { Container, Eyebrow } from "./container";
+import { BrandLogo } from "./brand-logo";
 import { ButtonLink } from "@/components/ui/button";
 import { cn } from "@/lib/cn";
 import { CONTACT_EMAIL, SITE_NAME } from "@/lib/site";
@@ -67,14 +68,9 @@ export function Footer({
   return (
     <footer className="border-t border-border bg-background">
       <Container className="py-9">
-        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr]">
+        <div className="flex flex-col justify-between gap-8 sm:flex-row sm:items-start">
           <div>
-            <Link
-              href={localizePath("/", locale)}
-              className="text-xl font-extrabold tracking-tighter"
-            >
-              TEXTGENERATORS<span className="text-primary">.online</span>
-            </Link>
+            <BrandLogo locale={locale} />
             <p className="mt-3 max-w-sm text-xs leading-relaxed text-muted-foreground">
               {dict.footer.description}
             </p>
@@ -84,7 +80,7 @@ export function Footer({
             </p>
           </div>
 
-          <div>
+          <div className="sm:min-w-36">
             <Eyebrow>{dict.footer.navigationTitle}</Eyebrow>
             <ul className="mt-3 space-y-2 text-xs">
               {navLinks.map((item) => (
@@ -96,15 +92,6 @@ export function Footer({
                     {item.label}
                   </Link>
                 </li>
-              ))}
-            </ul>
-          </div>
-
-          <div>
-            <Eyebrow>{dict.footer.rolloutTitle}</Eyebrow>
-            <ul className="mt-3 space-y-2 text-xs text-muted-foreground">
-              {dict.footer.rolloutItems.map((phase) => (
-                <li key={phase}>{phase}</li>
               ))}
             </ul>
           </div>

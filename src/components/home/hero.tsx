@@ -39,7 +39,7 @@ export function Hero({
             {dict.home.intro}
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
-            <ButtonLink href={localizePath("/#roadmap", locale)}>
+            <ButtonLink href={localizePath("/#tools", locale)}>
               {dict.home.primaryCta}
               <ArrowRight
                 size={15}
@@ -131,7 +131,7 @@ export function Hero({
               {dict.common.comingSoon}
             </p>
             <p className="mt-1.5 font-serif text-base italic leading-snug">
-              7 Languages
+              {dict.common.sevenLanguagesBadge}
             </p>
             <p className="mt-1 text-[11px] leading-relaxed text-primary-foreground/80">
               EN · NL · ES · FR · RU · ZH · AR

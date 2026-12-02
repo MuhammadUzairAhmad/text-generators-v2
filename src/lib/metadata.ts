@@ -71,6 +71,7 @@ export function createMetadata({
   const canonicalPath = locale === "en" ? subPath : `/${locale}${subPath}`;
 
   return {
+    metadataBase: siteUrl,
     title: { absolute: fullTitle },
     description,
     keywords,
@@ -88,11 +89,20 @@ export function createMetadata({
       title: fullTitle,
       description,
       url: absoluteUrl(canonicalPath),
+      images: [
+        {
+          url: absoluteUrl("/opengraph-image/"),
+          width: 1200,
+          height: 630,
+          alt: `${SITE_NAME} — Free Online Text & Typography Tools`,
+        },
+      ],
     },
     twitter: {
       card: "summary_large_image",
       title: fullTitle,
       description,
+      images: [absoluteUrl("/opengraph-image/")],
     },
     ...(includeRobots
       ? { robots: { index: isPublicSite, follow: isPublicSite } }

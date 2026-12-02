@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Type, Sparkles, PenTool, Globe, ArrowRight } from "lucide-react";
 import { Container, Eyebrow } from "@/components/layout/container";
 import { PageIntro } from "@/components/layout/page-intro";
-import { SectionHeading } from "@/components/layout/section-heading";
 import { ContactCta } from "@/components/layout/footer";
 import { Breadcrumbs } from "@/components/ui/breadcrumbs";
 import { ButtonLink } from "@/components/ui/button";
@@ -139,25 +138,7 @@ export default async function AboutPage({
 
       <section>
         <Container className="border-b border-border py-8">
-          <SectionHeading
-            eyebrow={dict.about.approachEyebrow}
-            title={dict.about.approachSub}
-          />
-          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-            {dict.about.approach.map((item, i) => (
-              <article key={item.title} className="rounded-lg bg-surface p-5">
-                <span className="font-serif text-4xl text-[#a65f29]">
-                  0{i + 1}
-                </span>
-                <h3 className="mt-4 text-base">{item.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                  {item.description}
-                </p>
-              </article>
-            ))}
-          </div>
-
-          <div className="mt-7 flex flex-wrap items-center justify-between gap-5 border-t border-border pt-6">
+          <div className="flex flex-wrap items-center justify-between gap-5">
             <div className="max-w-xl">
               <Eyebrow>{dict.about.standardsEyebrow}</Eyebrow>
               <h2 className="mt-2 text-xl">{dict.about.standardsTitle}</h2>

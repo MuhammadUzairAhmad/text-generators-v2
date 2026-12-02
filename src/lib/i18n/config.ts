@@ -12,9 +12,9 @@ export type Locale = (typeof SUPPORTED_LOCALES)[number];
 
 export const DEFAULT_LOCALE: Locale = "en";
 
-export const RTL_LOCALES = ["ar"] as const;
+const RTL_LOCALES = ["ar"] as const;
 
-export interface LocaleMetadata {
+interface LocaleMetadata {
   code: Locale;
   name: string;
   nativeName: string;

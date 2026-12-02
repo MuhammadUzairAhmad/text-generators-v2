@@ -1,24 +1,24 @@
 {
   "common": {
     "siteName": "TextGenerators.online",
-    "brandTagline": "Browser-First Typography Studio · 7 Languages",
+    "brandTagline": "Free Online Typography & Text Tools · 7 Languages",
     "skipToContent": "Skip to content",
     "comingSoon": "Coming soon",
+    "sevenLanguagesBadge": "7 Languages",
     "language": "Language",
     "selectLanguage": "Select language",
     "chooseLanguageTitle": "Choose Language / اختر اللغة",
     "backToHome": "Back to home",
-    "readMore": "Read more",
     "copy": "Copy",
     "copied": "Copied",
     "privacyBadge": "100% browser-first privacy · Zero text tracking",
     "notFoundTitle": "Page Not Found",
     "notFoundHeading": "This page could not be found.",
-    "notFoundDescription": "We are launching TextGenerators.online in planned weekly phases. Visit the home roadmap or get in touch below."
+    "notFoundDescription": "Explore our upcoming collection of free Unicode text generators and signature tools, or reach out with your feedback."
   },
   "nav": {
     "home": "Home",
-    "roadmap": "Roadmap",
+    "tools": "Tools",
     "about": "About",
     "privacy": "Privacy",
     "contact": "Contact",
@@ -27,242 +27,248 @@
     "explore": "Explore"
   },
   "footer": {
-    "description": "Free, instant browser-based typography tools, Unicode styling, and handwritten signatures launching in 7 languages.",
+    "description": "Free, instant browser-based typography tools, Unicode text styles, and handwritten signature makers in 7 languages.",
     "navigationTitle": "Pages",
-    "rolloutTitle": "Upcoming Rollout",
-    "rolloutItems": [
-      "Phase 1 · Core Site & Indexing (Live)",
-      "Phase 2 · Unicode & Fancy Styles",
-      "Phase 3 · Bold, Italic & Cursive",
-      "Phase 4 · Glitch & Cursed Studio",
-      "Phase 5 · Signatures & Hashtags",
-      "Phase 6 · Multilingual Typography Blog"
-    ],
-    "ctaEyebrow": "Stay connected",
-    "ctaHeading": "Have a font request or feedback before launch?",
-    "ctaDescription": "Tell us which text tools or language features you want prioritized in our upcoming weekly releases.",
+    "ctaEyebrow": "Share your ideas",
+    "ctaHeading": "Looking for a specific font or text style?",
+    "ctaDescription": "Tell us which text generators, fonts, or language features would help your social posts, bios, or designs most.",
     "ctaButton": "Get in touch",
     "rights": "All rights reserved.",
-    "browserNote": "Client-side typography engine · Zero server text storage"
+    "browserNote": "Works right in your browser · Your text stays private"
   },
   "home": {
-    "metaTitle": "TextGenerators.online — Multilingual Typography & Text Studio",
-    "metaDescription": "TextGenerators.online is launching browser-first Unicode text generators, glitch studios, and signature tools across 7 languages. Explore our upcoming release roadmap.",
+    "metaTitle": "TextGenerators.online — Free Online Text & Typography Tools",
+    "metaDescription": "TextGenerators.online brings free Unicode text converters, fancy font styles, glitch text effects, and handwritten signature tools to 7 languages. Preview our upcoming tools.",
     "keywords": [
       "TextGenerators.online",
       "Text Generator",
-      "Unicode Text Tools",
       "Fancy Text Generator",
-      "Signature Generator",
-      "Multilingual Text Tools"
+      "Unicode Font Styles",
+      "Glitch Text Generator",
+      "Signature Generator"
     ],
-    "eyebrow": "TextGenerators.online · Launching in 7 Languages",
+    "eyebrow": "Free Online Text Tools · 7 Languages",
     "headlineTop": "Good words.",
     "headlineAccent": "Carefully styled.",
-    "intro": "We are preparing a fast, privacy-first suite of Unicode text converters, glitch studios, and handwritten signature tools—rolling out step by step across English, Dutch, Spanish, French, Russian, Chinese, and Arabic.",
-    "primaryCta": "Explore tool roadmap",
+    "intro": "Turn plain words into bold, cursive, fancy, or glitchy text—and create crisp handwritten signatures—all free, private, and launching soon in 7 languages.",
+    "primaryCta": "Explore upcoming tools",
     "secondaryCta": "Contact us",
-    "heroHighlightLabel": "Launch Preview",
-    "heroHighlightTitle": "11 Tools · 7 Languages",
-    "heroPreviewEyebrow": "Coming soon · Interactive preview",
-    "heroPreviewTitle": "Instant Unicode & Signature Suite",
-    "heroPreviewSubtitle": "Zero accounts. Zero uploads. Designed to run locally inside your browser tab.",
+    "heroHighlightLabel": "Launching Soon",
+    "heroHighlightTitle": "11 Free Tools",
+    "heroPreviewEyebrow": "Tool Suite Preview",
+    "heroPreviewTitle": "Instant Unicode & Signatures",
     "heroPreviewSamples": [
-      { "label": "Serif Bold", "value": "𝐓𝐞𝐱𝐭𝐆𝐞𝐧𝐞𝐫𝐚𝐭𝐨𝐫𝐬.𝐨𝐧𝐥𝐢𝐧𝐞" },
-      { "label": "Cursive Script", "value": "𝒞𝒶𝓇ℯ𝒻𝓊𝓁𝓁𝓎 𝒮𝓉𝓎𝓁ℯ𝒹" },
-      { "label": "Bracket Frame", "value": "【Ｗｅｅｋｌｙ　Ｒｏｌｌｏｕｔ】" }
+      {
+        "label": "Serif Bold",
+        "value": "𝐓𝐞𝐱𝐭𝐆𝐞𝐧𝐞𝐫𝐚𝐭𝐨𝐫𝐬.𝐨𝐧𝐥𝐢𝐧𝐞"
+      },
+      {
+        "label": "Cursive Script",
+        "value": "𝒞𝒶𝓇ℯ𝒻𝓊𝓁𝓁𝓎 𝒮𝓉𝓎𝓁ℯ𝒹"
+      },
+      {
+        "label": "Bracket Frame",
+        "value": "【Ｓｔｙｌｉｓｈ　Ｔｅｘｔ】"
+      }
     ],
-    "roadmapEyebrow": "Phased Rollout",
-    "roadmapTitle": "Upcoming tools",
-    "roadmapDescription": "Tools launch week by week after core site indexing—preview what is arriving next.",
-    "phaseNotice": "Phase 1 is live for core indexing across 7 languages. Interactive tool workspaces unlock weekly starting in Phase 2.",
+    "toolsEyebrow": "Coming Soon",
+    "toolsTitle": "Explore our upcoming tools",
+    "toolsDescription": "Copy-and-paste Unicode fonts, creative text effects, and handwritten signatures—launching soon.",
+    "toolsNotice": "We are putting the finishing touches on our full collection of free text and signature tools across 7 languages. Preview what is arriving soon below.",
+    "categories": {
+      "unicode": "Unicode Styles",
+      "social": "Bio & Social",
+      "frames": "Frames & Brackets",
+      "effects": "Text Effects",
+      "signatures": "Signatures"
+    },
     "tools": {
       "textStyles": {
         "title": "100+ Text Styles Converter",
-        "description": "158 mathematical, enclosed, decorative, and script Unicode alphabets ready to copy and paste anywhere."
+        "description": "Transform plain text into 158 mathematical, serif, gothic, circled, and decorative Unicode styles ready to copy anywhere."
       },
       "fancyText": {
         "title": "Fancy Text Generator",
-        "description": "88 bio flourishes, wing frames, cute kaomoji, and gaming clan tags with multilingual search."
+        "description": "Browse 88 bio flourishes, angel wings, cute kaomoji, and gaming clan tags designed to stand out on profiles."
       },
       "bracket": {
         "title": "Bracket & Boxed Text",
-        "description": "26 per-character Japanese & geometric brackets plus 6 multi-line ASCII banner frames."
+        "description": "Wrap names and headings in 26 Japanese & geometric brackets or build neat multi-line boxed text banners."
       },
       "bold": {
         "title": "Bold Text Generator",
-        "description": "Dedicated clean workspace for serif and sans bold Unicode lettering on social posts and bios."
+        "description": "Make headlines, social media captions, and announcements stand out with clean serif and sans bold Unicode letters."
       },
       "italic": {
         "title": "Italic Text Generator",
-        "description": "Instant slanted and italic Unicode typography for captions, notes, and emphasis."
+        "description": "Create slanted and italic Unicode typography in one click for quotes, captions, bios, and notes."
       },
       "smallCaps": {
         "title": "Small Caps Generator",
-        "description": "Convert standard lowercase words into crisp small capital letters for handles and headings."
+        "description": "Convert standard lowercase words into crisp small capital letters for usernames, headings, and minimalist bios."
       },
       "cursive": {
         "title": "Cursive Text Generator",
-        "description": "Flowing Unicode script styles crafted for aesthetic profiles, titles, and messages."
+        "description": "Give your messages, greetings, and profile titles a flowing handwritten script feel with copyable Unicode."
       },
       "glitch": {
         "title": "Glitch Text Generator",
-        "description": "Script-aware combining marks for Latin, Cyrillic, Arabic, and Chinese plus local animated GIF export."
+        "description": "Add controlled glitch effects across Latin, Cyrillic, Arabic, and Chinese text—plus download animated GIFs."
       },
       "cursed": {
         "title": "Cursed Text Generator",
-        "description": "12 horror and Zalgo presets with intensity sliders, directional toggles, and deterministic seeds."
+        "description": "Create spooky, creepy Zalgo text with 12 presets and easy sliders for gaming tags, stories, and Halloween posts."
       },
       "signature": {
         "title": "Signature Generator",
-        "description": "62 self-hosted handwritten web fonts plus a smooth vector canvas pad with 1x–3x transparent PNG export."
+        "description": "Type your name in 62 real handwriting fonts or draw with your mouse or finger and download a transparent PNG."
       },
       "hashtag": {
         "title": "Hashtag Generator",
-        "description": "Client-side keyword extractor with #CamelCase formatting, platform limit meters, and 30 niche packs."
+        "description": "Turn captions into clean #CamelCase hashtags with platform limit helpers for Instagram, TikTok, YouTube, and LinkedIn."
       }
     },
-    "principlesEyebrow": "How we build",
-    "principlesTitle": "Built to stay simple and private",
-    "principlesDescription": "Every phase follows four strict engineering standards before going live.",
+    "principlesEyebrow": "Why TextGenerators",
+    "principlesTitle": "Simple, fast, and built for everyday writing",
+    "principlesDescription": "Thoughtful typography utilities designed around speed, clarity, and your privacy.",
     "principles": [
       {
-        "title": "Browser-First Privacy",
-        "description": "Your drafts, names, and drawings stay inside your browser tab—never uploaded to a server."
+        "title": "Private by Design",
+        "description": "Your drafts, names, and signatures stay right inside your browser tab—never uploaded or stored on a server."
       },
       {
-        "title": "7-Language Parity",
-        "description": "Every page and tool launches with full support for EN, NL, ES, FR, RU, ZH, and RTL Arabic."
-      },
-      {
-        "title": "Measured Rollout",
-        "description": "We index clean core pages first, then unlock verified tool suites week by week."
-      },
-      {
-        "title": "Zero Bloat",
-        "description": "Fast static shells, self-hosted fonts, accessible keyboard navigation, and crisp typography."
-      }
-    ],
-    "aboutEyebrow": "About the project",
-    "aboutHeadingLine1": "Clear typography.",
-    "aboutHeadingLine2": "Zero noise.",
-    "aboutSummary": "TextGenerators.online is designed around calm, readable interfaces where every tool runs locally in your browser without signups, popups, or hidden tracking.",
-    "aboutCta": "More about us"
-  },
-  "about": {
-    "metaTitle": "About TextGenerators.online",
-    "metaDescription": "Learn how TextGenerators.online builds browser-first Unicode text tools, signature generators, and multilingual utilities across 7 languages.",
-    "keywords": [
-      "About TextGenerators.online",
-      "Browser Text Utilities",
-      "Multilingual Unicode Studio"
-    ],
-    "eyebrow": "About",
-    "titleTop": "Simple tools.",
-    "titleAccent": "Carefully engineered.",
-    "intro1": "TextGenerators.online is a browser-first typography platform focused on turning everyday text into expressive Unicode styles, clean glitch effects, and handwritten signatures.",
-    "intro2": "Instead of shipping noisy ad-filled pages, we are rolling out every tool in deliberate weekly phases across 7 languages—starting with a solid, indexable core.",
-    "handNote": ["Build", "useful tools", "for everyone."],
-    "capabilitiesEyebrow": "What is coming",
-    "capabilities": [
-      {
-        "title": "Unicode Styles",
-        "description": "158+ copy-ready mathematical, script, bracket, and bio styles preserving URLs and emojis."
-      },
-      {
-        "title": "Controlled Glitch",
-        "description": "Script-aware diacritic engines that respect Arabic ligatures, Hanzi, Cyrillic, and Latin."
-      },
-      {
-        "title": "Real-Font Signatures",
-        "description": "62 self-hosted open-source fonts and a smooth drawing pad exporting transparent PNGs."
+        "title": "Copy & Paste Ready",
+        "description": "Styled text works cleanly across Instagram, TikTok, Discord, X, WhatsApp, and blogs while keeping links and emojis intact."
       },
       {
         "title": "7 Languages & RTL",
-        "description": "Native localized routes, metadata, and mirrored Arabic RTL layouts out of the box."
+        "description": "Crafted for English, Dutch, Spanish, French, Russian, Chinese, and right-to-left Arabic readers and creators."
+      },
+      {
+        "title": "Free & Instant",
+        "description": "No signups, no clutter, and no waiting—just clean tools that work smoothly on desktop and mobile."
       }
     ],
-    "approachEyebrow": "Rollout plan",
-    "approachSub": "From foundation to full studio.",
-    "approach": [
+    "aboutEyebrow": "About TextGenerators",
+    "aboutHeadingLine1": "Expressive typography.",
+    "aboutHeadingLine2": "Zero clutter.",
+    "aboutSummary": "TextGenerators.online is a free collection of browser-based text and signature tools made for creators, writers, students, and everyday social sharing.",
+    "aboutCta": "Learn more about us"
+  },
+  "about": {
+    "metaTitle": "About TextGenerators.online — Free Online Text & Signature Tools",
+    "metaDescription": "Discover TextGenerators.online: free, private, browser-based Unicode text generators, glitch effects, and handwritten signature tools in 7 languages.",
+    "keywords": [
+      "About TextGenerators.online",
+      "Free Text Tools",
+      "Unicode Typography Studio"
+    ],
+    "eyebrow": "About",
+    "titleTop": "Simple tools.",
+    "titleAccent": "Made for your words.",
+    "intro1": "TextGenerators.online is a browser-based typography studio built to help anyone style everyday text, create eye-catching social bios, and design crisp handwritten signatures in seconds.",
+    "intro2": "Whether you need bold Unicode text for a caption, decorative brackets for a gaming tag, or a transparent PNG signature for a document, everything works right in your browser without accounts or downloads.",
+    "handNote": [
+      "Simple tools",
+      "for everyday",
+      "words."
+    ],
+    "capabilitiesEyebrow": "What you can create",
+    "capabilities": [
       {
-        "title": "Phase 1 · Core Index",
-        "description": "Establish clean Home, About, Privacy, and Contact routes across 7 languages."
+        "title": "Unicode Fonts & Styles",
+        "description": "Over 158 copy-and-paste text styles—from bold and cursive to aesthetic brackets—while keeping URLs and emojis intact."
       },
       {
-        "title": "Phase 2–3 · Style Tools",
-        "description": "Launch the 100+ Text Styles converter, Fancy/Bracket tools, and focused style pages."
+        "title": "Glitch & Creative Effects",
+        "description": "Smart text effects tailored for Latin, Cyrillic, Arabic, and Chinese scripts, plus local animated GIF exports."
       },
       {
-        "title": "Phase 4 · Effects & GIF",
-        "description": "Release Glitch & Cursed studios with local Web Worker animated GIF rendering."
+        "title": "Handwritten Signatures",
+        "description": "62 real handwriting fonts and a smooth drawing pad so you can download crisp, transparent PNG signatures anytime."
       },
       {
-        "title": "Phase 5–6 · Signatures & Blog",
-        "description": "Ship Signature & Hashtag generators followed by our multilingual typography guides."
+        "title": "7 Languages & RTL",
+        "description": "Full support for English, Dutch, Spanish, French, Russian, Chinese, and right-to-left Arabic."
       }
     ],
-    "standardsEyebrow": "Privacy & Transparency",
-    "standardsTitle": "Everything runs locally in your browser",
-    "standardsBody": "Unicode conversion, glitch animation frames, and canvas signatures are computed directly on your device. No account is required, and no typed text is stored on our servers.",
+    "standardsEyebrow": "Privacy & Trust",
+    "standardsTitle": "Everything stays in your browser",
+    "standardsBody": "Text styling, glitch effects, and signature drawings happen directly on your own device. No account is needed, and we never store the words or signatures you type.",
     "standardsCta": "Read Privacy Policy"
   },
   "privacy": {
     "metaTitle": "Privacy Policy — TextGenerators.online",
-    "metaDescription": "How TextGenerators.online handles browser processing, contact messages, local preferences, and zero text tracking.",
+    "metaDescription": "How TextGenerators.online protects your privacy with 100% browser-based text processing and zero text tracking.",
     "keywords": [
       "TextGenerators.online Privacy Policy",
       "Browser-First Privacy",
-      "Local Processing"
+      "Private Text Tools"
     ],
-    "eyebrow": "Privacy · Updated November 2026",
+    "eyebrow": "Privacy · Updated December 2026",
     "title": "Privacy, in plain words.",
-    "intro": "Your words stay with you. These notes explain how TextGenerators.online handles data during Phase 1 and across upcoming tool releases.",
-    "handNote": ["Your text", "stays in your", "browser tab."],
-    "summaryEyebrow": "Quick summary",
+    "intro": "Your words belong to you. These notes explain clearly how TextGenerators.online handles your text, preferences, and contact messages.",
+    "handNote": [
+      "Your words",
+      "stay right in",
+      "your browser."
+    ],
+    "summaryEyebrow": "At a glance",
     "summaryRows": [
-      { "topic": "Typed text & signatures", "policy": "Processed locally in browser memory; never sent to a server." },
-      { "topic": "Accounts & tracking", "policy": "No user accounts, no behavioral ad trackers, and no selling of data." },
-      { "topic": "Contact form messages", "policy": "Used solely to read and reply to your inquiry." },
-      { "topic": "Hosting logs", "policy": "Standard server delivery logs (IP, user-agent) managed by the site host." }
+      {
+        "topic": "Typed text & signatures",
+        "policy": "Processed locally on your device; never sent to or saved on a server."
+      },
+      {
+        "topic": "Accounts & ad tracking",
+        "policy": "No user accounts, no behavioral ad tracking, and no selling of personal data."
+      },
+      {
+        "topic": "Contact messages",
+        "policy": "Used solely to read your note and reply to your question."
+      },
+      {
+        "topic": "Website hosting",
+        "policy": "Standard secure server delivery logs managed by our hosting provider."
+      }
     ],
     "sections": [
       {
-        "heading": "1. Local browser processing",
+        "heading": "1. Your text stays on your device",
         "paragraphs": [
-          "All upcoming text converters, glitch generators, and signature canvas tools are engineered to execute 100% inside your browser tab. Your input text, signature names, and drawn strokes are never transmitted to an application backend.",
-          "Generated PNG signatures and animated Glitch GIFs will also be rendered locally using browser Canvas APIs and Web Workers."
+          "All text converters, glitch effects, and signature tools on TextGenerators.online are built to run right inside your browser tab. The words you type, the names you enter, and the signatures you draw are never sent to our servers.",
+          "Downloaded PNG signatures and animated GIFs are generated directly on your device."
         ]
       },
       {
-        "heading": "2. Preferences on your device",
+        "heading": "2. Preferences & favorites",
         "paragraphs": [
-          "When tool workspaces launch in Phases 2–5, optional conveniences such as favorite styles or recent picks may be saved strictly in your browser's local storage. You can clear browser storage at any time."
+          "Optional conveniences such as your favorite text styles or recent picks are saved only inside your own browser's storage on your device, and you can clear them whenever you like."
         ]
       },
       {
         "heading": "3. Contact inquiries",
         "paragraphs": [
-          "If you send us a message via the Contact page or email contact@textgenerators.online, we receive the name, email address, subject, and message you submit so we can respond. We do not use contact submissions for marketing lists."
+          "When you reach out through our Contact page or email contact@textgenerators.online, we only use your name, email address, and message to respond to you. We never add you to marketing lists."
         ]
       },
       {
-        "heading": "4. Hosting & self-hosted fonts",
+        "heading": "4. Website delivery & fonts",
         "paragraphs": [
-          "Your browser requests pages, stylesheets, and self-hosted font files from our web server. Like any standard website, the hosting provider processes basic connection metadata to deliver files securely. Typography fonts are bundled directly with the site rather than fetched from third-party trackers."
+          "Your browser downloads our pages, stylesheets, and bundled fonts directly from our web host. Like any website, the hosting provider processes basic connection details to deliver pages safely, and our typography fonts are served directly without third-party font trackers."
         ]
       },
       {
-        "heading": "5. Policy updates",
+        "heading": "5. Updates to this policy",
         "paragraphs": [
-          "As new phases roll out (including our multilingual blog in Phase 6), we will update this page before enabling any feature that changes how data is handled."
+          "Whenever we add new features or tools that change how data is handled, we will update this page in plain language before those features go live."
         ]
       }
     ]
   },
   "contact": {
     "metaTitle": "Contact Us — TextGenerators.online",
-    "metaDescription": "Have a font request, feedback on our upcoming text tools, or a partnership inquiry? Reach the TextGenerators.online team.",
+    "metaDescription": "Have a font suggestion, tool idea, or question for TextGenerators.online? Send us a message anytime.",
     "keywords": [
       "Contact TextGenerators.online",
       "Font Request",
@@ -270,29 +276,32 @@
     ],
     "eyebrow": "Contact",
     "title": "Let’s talk.",
-    "subtitle": "Questions, style requests, or early feedback.",
-    "intro": "Reach us directly by email or send a quick note below while we roll out our upcoming tools across 7 languages.",
-    "handNote": ["Ideas,", "requests,", "feedback."],
+    "subtitle": "Questions, style suggestions, or feedback.",
+    "intro": "Have an idea for a new font style, text generator, or language improvement? Reach us by email or send a quick note below.",
+    "handNote": [
+      "Ideas,",
+      "requests,",
+      "feedback."
+    ],
     "directTitle": "Direct email",
-    "availability": "Active during phased launch across 7 languages",
-    "replyTime": "Typically within 1–2 business days",
+    "availability": "Supporting creators & readers in 7 languages",
+    "replyTime": "Typically replies within 1–2 business days",
     "writeEmail": "Write an email",
     "copyEmail": "Copy email address",
     "emailCopied": "Email copied to clipboard",
     "formTitle": "Send a message",
-    "formSubtitle": "Tell us which tool, language, or style you would like to see prioritized.",
+    "formSubtitle": "Tell us which tool, font style, or language feature you would like to see.",
     "nameLabel": "Your name",
     "namePlaceholder": "Alex Morgan",
     "emailLabel": "Email address",
     "emailPlaceholder": "you@example.com",
     "subjectLabel": "Subject",
-    "subjectPlaceholder": "e.g. Style request for Phase 2",
+    "subjectPlaceholder": "e.g. Font style or tool suggestion",
     "messageLabel": "Message",
-    "messagePlaceholder": "Share your idea, bug report, or feature suggestion...",
+    "messagePlaceholder": "Share your idea, question, or feedback...",
     "sendButton": "Send message",
-    "sendingButton": "Sending...",
     "successTitle": "Message ready",
-    "successBody": "Thank you for reaching out. Your inquiry has been recorded—or if no backend endpoint is configured yet, your email client can send it directly to contact@textgenerators.online.",
+    "successBody": "Thank you for reaching out. Your note is ready—if your email app did not open automatically, you can email us directly at contact@textgenerators.online.",
     "sendAnother": "Send another message",
     "validation": {
       "nameRequired": "Please enter at least 2 characters for your name.",
@@ -301,18 +310,18 @@
       "messageMin": "Please write at least 10 characters in your message."
     },
     "paths": {
-      "toolsTitle": "Requesting a tool or style?",
-      "toolsDescription": "Help shape our Phase 2–5 weekly launches:",
+      "toolsTitle": "Suggesting a style or tool?",
+      "toolsDescription": "We love hearing what creators want next:",
       "toolsBullets": [
-        "Specific Unicode alphabets, frames, or symbols",
-        "Handwriting or calligraphy font suggestions",
-        "Language improvements across EN, NL, ES, FR, RU, ZH, or AR"
+        "New Unicode alphabets, symbols, or decorative frames",
+        "Handwriting or calligraphy signature font requests",
+        "Translation improvements across EN, NL, ES, FR, RU, ZH, or AR"
       ],
-      "partnerTitle": "Partnerships & technical questions?",
-      "partnerDescription": "Share a brief note and we will get back to you:",
+      "partnerTitle": "Questions or collaborations?",
+      "partnerDescription": "Send a quick note and our team will reply:",
       "partnerBullets": [
-        "Accessibility or browser compatibility feedback",
-        "Editorial collaborations for Phase 6 guides",
+        "Device or social platform compatibility questions",
+        "Editorial & typography guide collaborations",
         "General questions about TextGenerators.online"
       ]
     }
