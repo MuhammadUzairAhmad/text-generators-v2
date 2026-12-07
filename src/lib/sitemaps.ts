@@ -11,17 +11,11 @@ interface SitemapIndexEntry {
   lastModified?: string;
 }
 
-interface SitemapAlternate {
-  hreflang: string;
-  href: string;
-}
-
 interface SitemapUrlEntry {
   url: string;
   lastModified?: string;
   changeFrequency?: "always" | "hourly" | "daily" | "weekly" | "monthly" | "yearly" | "never";
   priority?: number;
-  alternates?: SitemapAlternate[];
 }
 
 // Phase 1: Index only live core pages (tools are added here as each phase launches).
@@ -134,17 +128,6 @@ export function buildLocaleSitemapEntries(
     const clean = path === "/" ? "" : path.replace(/^\/+|\/+$/g, "");
     const pageUrl = buildLocalizedPageUrl(clean, locale, origin);
 
-    const alternates: SitemapAlternate[] = [
-      {
-        hreflang: "x-default",
-        href: buildLocalizedPageUrl(clean, "en", origin),
-      },
-      ...SUPPORTED_LOCALES.map((altLocale) => ({
-        hreflang: altLocale,
-        href: buildLocalizedPageUrl(clean, altLocale, origin),
-      })),
-    ];
-
     return {
       url: pageUrl,
       lastModified: STATIC_LAST_MODIFIED,
@@ -152,7 +135,6 @@ export function buildLocaleSitemapEntries(
       priority: Number(
         ((path === "/" ? 1.0 : 0.8) * (locale === "en" ? 1.0 : 0.9)).toFixed(2),
       ),
-      alternates,
     };
   });
 }
@@ -181,13 +163,6 @@ export function renderUrlSetXml(entries: SitemapUrlEntry[]): string {
   const rows = entries
     .map((entry) => {
       const lines = [`    <loc>${escapeXml(entry.url)}</loc>`];
-      if (entry.alternates?.length) {
-        for (const alt of entry.alternates) {
-          lines.push(
-            `    <xhtml:link rel="alternate" hreflang="${escapeXml(alt.hreflang)}" href="${escapeXml(alt.href)}" />`,
-          );
-        }
-      }
       if (entry.lastModified) {
         lines.push(`    <lastmod>${escapeXml(entry.lastModified)}</lastmod>`);
       }
@@ -203,7 +178,7 @@ export function renderUrlSetXml(entries: SitemapUrlEntry[]): string {
 
   return [
     '<?xml version="1.0" encoding="UTF-8"?>',
-    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">',
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
     ...(rows ? [rows] : []),
     "</urlset>",
     "",
