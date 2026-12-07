@@ -16,7 +16,7 @@
    - **Home (`/`)**: Portfolio-style hero with `GridBackground`, static studio preview card, **Upcoming Tools Roadmap** grid (11 planned tools across Phases 2–5 with `Coming soon` badges & static samples), 4-step editorial principles (`01–04`), `AboutTeaser`, and `ContactCta`.
    - **About (`/about/`)**: `PageIntro` with `Caveat` marginalia note + `TG` monogram card, 4 capability cards, 4-step approach cards, privacy commitment, and `ContactCta`.
    - **Privacy (`/privacy/`)**: Browser-first privacy summary table & 5 policy sections across all 7 locales.
-   - **Contact (`/contact/`)**: Portfolio-inspired contact page with direct email (`contact@textgenerators.online`), copy-to-clipboard button, inquiry path cards, and validated frontend Contact form (`mailto:`).
+   - **Contact (`/contact/`)**: Portfolio-inspired contact page with direct email (`SEO@compusynex.com`), copy-to-clipboard button, inquiry path cards, and validated frontend Contact form (`mailto:`).
 4. **Clean Search Indexing**:
    - `src/app/robots.ts` and `src/app/sitemap.xml/route.ts` indexing only live Phase 1 routes (`/`, `/about/`, `/privacy/`, `/contact/` across 7 locales = 28 URLs).
    - `hreflang` + `x-default` alternates and JSON-LD (`WebSite`, `WebApplication`, `ContactPage`, `BreadcrumbList`).
