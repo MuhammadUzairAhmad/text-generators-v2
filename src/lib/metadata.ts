@@ -75,6 +75,9 @@ export function createMetadata({
     title: { absolute: fullTitle },
     description,
     keywords,
+    verification: {
+      google: "AVkAHrI6lE_o9s36VIa4o03zYXB-gCbKLQIemRt7ZjA",
+    },
     authors: [{ name: SITE_NAME, url: absoluteUrl("/") }],
     creator: SITE_NAME,
     publisher: SITE_NAME,
