@@ -28,6 +28,7 @@ export function proxy(request: NextRequest) {
     pathname === "/llms.txt" ||
     pathname === "/robots.txt" ||
     pathname === "/sitemap.xml" ||
+    pathname.startsWith("/sitemap/") ||
     /\.[a-zA-Z0-9]+$/.test(pathname)
   ) {
     return applySecurityHeaders(NextResponse.next());

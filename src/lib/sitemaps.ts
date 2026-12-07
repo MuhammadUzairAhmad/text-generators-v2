@@ -1,18 +1,30 @@
-import { SUPPORTED_LOCALES } from "@/lib/i18n/config";
+import { SUPPORTED_LOCALES, isLocale, type Locale } from "@/lib/i18n/config";
 import { absoluteUrl, isPublicSite, siteUrl } from "@/lib/metadata";
 
 const SITEMAP_CACHE_CONTROL =
   "public, max-age=0, s-maxage=3600, stale-while-revalidate=86400";
-const STATIC_LAST_MODIFIED = "2026-11-30T00:00:00.000Z";
+const STATIC_LAST_MODIFIED = "2026-12-07T00:00:00.000Z";
+const ROOT_SITEMAP_FILENAME = "main.xml";
+
+interface SitemapIndexEntry {
+  url: string;
+  lastModified?: string;
+}
+
+interface SitemapAlternate {
+  hreflang: string;
+  href: string;
+}
 
 interface SitemapUrlEntry {
   url: string;
   lastModified?: string;
   changeFrequency?: "always" | "hourly" | "daily" | "weekly" | "monthly" | "yearly" | "never";
   priority?: number;
+  alternates?: SitemapAlternate[];
 }
 
-// Phase 1: Index only live informational core pages (tools are added here as they launch).
+// Phase 1: Index only live core pages (tools are added here as each phase launches).
 const CORE_STATIC_PATHS = [
   "/",
   "/about",
@@ -67,39 +79,115 @@ function buildPublicSitemapUrl(path: string, origin: string): string {
   return new URL(normalizedPathname, origin).toString();
 }
 
-export function buildStaticSitemapEntries(request?: Request): SitemapUrlEntry[] {
+function buildLocalizedPageUrl(
+  cleanPath: string,
+  locale: Locale,
+  origin: string,
+): string {
+  if (locale === "en") {
+    return buildPublicSitemapUrl(cleanPath ? `/${cleanPath}/` : "/", origin);
+  }
+  return buildPublicSitemapUrl(
+    cleanPath ? `/${locale}/${cleanPath}/` : `/${locale}/`,
+    origin,
+  );
+}
+
+export function getLocaleSitemapFilename(locale: Locale): string {
+  return locale === "en" ? ROOT_SITEMAP_FILENAME : `${locale}.xml`;
+}
+
+/** Maps `/sitemap/main.xml` -> `"en"` and `/sitemap/<lang>.xml` -> non-English locale. */
+export function parseSitemapLocale(filename: string): Locale | null {
+  const normalized = filename.toLowerCase();
+  if (normalized === ROOT_SITEMAP_FILENAME || normalized === "main") {
+    return "en";
+  }
+  const match = /^([a-z]{2})(?:\.xml)?$/.exec(normalized);
+  if (!match) return null;
+  const candidate = match[1];
+  if (!isLocale(candidate) || candidate === "en") return null;
+  return candidate;
+}
+
+export function getSitemapIndexEntries(request?: Request): SitemapIndexEntry[] {
   const origin = getPublicSiteOrigin(request);
   if (!origin) return [];
 
-  const entries: SitemapUrlEntry[] = [];
+  return SUPPORTED_LOCALES.map((locale) => ({
+    url: buildPublicSitemapUrl(
+      `/sitemap/${getLocaleSitemapFilename(locale)}`,
+      origin,
+    ),
+    lastModified: STATIC_LAST_MODIFIED,
+  }));
+}
 
-  for (const path of CORE_STATIC_PATHS) {
+export function buildLocaleSitemapEntries(
+  locale: Locale,
+  request?: Request,
+): SitemapUrlEntry[] {
+  const origin = getPublicSiteOrigin(request);
+  if (!origin) return [];
+
+  return CORE_STATIC_PATHS.map((path) => {
     const clean = path === "/" ? "" : path.replace(/^\/+|\/+$/g, "");
+    const pageUrl = buildLocalizedPageUrl(clean, locale, origin);
 
-    for (const loc of SUPPORTED_LOCALES) {
-      const pageUrl =
-        loc === "en"
-          ? buildPublicSitemapUrl(clean ? `/${clean}/` : "/", origin)
-          : buildPublicSitemapUrl(clean ? `/${loc}/${clean}/` : `/${loc}/`, origin);
+    const alternates: SitemapAlternate[] = [
+      {
+        hreflang: "x-default",
+        href: buildLocalizedPageUrl(clean, "en", origin),
+      },
+      ...SUPPORTED_LOCALES.map((altLocale) => ({
+        hreflang: altLocale,
+        href: buildLocalizedPageUrl(clean, altLocale, origin),
+      })),
+    ];
 
-      entries.push({
-        url: pageUrl,
-        lastModified: STATIC_LAST_MODIFIED,
-        changeFrequency: path === "/" ? "weekly" : "monthly",
-        priority: Number(
-          ((path === "/" ? 1.0 : 0.8) * (loc === "en" ? 1.0 : 0.9)).toFixed(2),
-        ),
-      });
-    }
-  }
+    return {
+      url: pageUrl,
+      lastModified: STATIC_LAST_MODIFIED,
+      changeFrequency: path === "/" ? "weekly" : "monthly",
+      priority: Number(
+        ((path === "/" ? 1.0 : 0.8) * (locale === "en" ? 1.0 : 0.9)).toFixed(2),
+      ),
+      alternates,
+    };
+  });
+}
 
-  return entries;
+export function renderSitemapIndexXml(entries: SitemapIndexEntry[]): string {
+  const rows = entries
+    .map((entry) => {
+      const lines = [`    <loc>${escapeXml(entry.url)}</loc>`];
+      if (entry.lastModified) {
+        lines.push(`    <lastmod>${escapeXml(entry.lastModified)}</lastmod>`);
+      }
+      return `  <sitemap>\n${lines.join("\n")}\n  </sitemap>`;
+    })
+    .join("\n");
+
+  return [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+    ...(rows ? [rows] : []),
+    "</sitemapindex>",
+    "",
+  ].join("\n");
 }
 
 export function renderUrlSetXml(entries: SitemapUrlEntry[]): string {
   const rows = entries
     .map((entry) => {
       const lines = [`    <loc>${escapeXml(entry.url)}</loc>`];
+      if (entry.alternates?.length) {
+        for (const alt of entry.alternates) {
+          lines.push(
+            `    <xhtml:link rel="alternate" hreflang="${escapeXml(alt.hreflang)}" href="${escapeXml(alt.href)}" />`,
+          );
+        }
+      }
       if (entry.lastModified) {
         lines.push(`    <lastmod>${escapeXml(entry.lastModified)}</lastmod>`);
       }
@@ -115,7 +203,7 @@ export function renderUrlSetXml(entries: SitemapUrlEntry[]): string {
 
   return [
     '<?xml version="1.0" encoding="UTF-8"?>',
-    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">',
     ...(rows ? [rows] : []),
     "</urlset>",
     "",

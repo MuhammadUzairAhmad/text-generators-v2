@@ -10,7 +10,7 @@
    - Locked site to light theme (no dark/sepia toggle).
 2. **7-Language Infrastructure & Routing**:
    - Supported `en` (prefix-free default), `nl`, `es`, `fr`, `ru`, `zh`, and `ar` (`dir="rtl"`).
-   - Added `src/proxy.ts` with Next.js 16 `proxy()` convention for prefix-free `en` rewrites, `301` `/en/*` redirects, baseline security headers, and `/sitemap.xml` bypasses.
+   - Added `src/proxy.ts` with Next.js 16 `proxy()` convention for prefix-free `en` rewrites, `301` `/en/*` redirects, baseline security headers, and `/sitemap.xml` + `/sitemap/*` bypasses.
    - Configured `trailingSlash: true` and `headers()` in `next.config.ts`.
 3. **4 Indexable Core Pages (Zero Live Tools Yet)**:
    - **Home (`/`)**: Portfolio-style hero with `GridBackground`, static studio preview card, **Upcoming Tools Roadmap** grid (11 planned tools across Phases 2–5 with `Coming soon` badges & static samples), 4-step editorial principles (`01–04`), `AboutTeaser`, and `ContactCta`.
@@ -18,7 +18,7 @@
    - **Privacy (`/privacy/`)**: Browser-first privacy summary table & 5 policy sections across all 7 locales.
    - **Contact (`/contact/`)**: Portfolio-inspired contact page with direct email (`SEO@compusynex.com`), copy-to-clipboard button, inquiry path cards, and validated frontend Contact form (`mailto:`).
 4. **Clean Search Indexing**:
-   - `src/app/robots.ts` and `src/app/sitemap.xml/route.ts` indexing only live Phase 1 routes (`/`, `/about/`, `/privacy/`, `/contact/` across 7 locales = 28 URLs).
+   - `src/app/robots.ts`, `src/app/sitemap.xml/route.ts`, and `src/app/sitemap/[file]/route.ts` serving a `<sitemapindex>` at `/sitemap.xml` with `/sitemap/main.xml` (root English) and `/sitemap/{nl,es,zh,fr,ru,ar}.xml` (with `hreflang` alternates).
    - `hreflang` + `x-default` alternates and JSON-LD (`WebSite`, `WebApplication`, `ContactPage`, `BreadcrumbList`).
 
 ## Verification Gates

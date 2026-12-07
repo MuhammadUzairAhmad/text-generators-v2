@@ -31,7 +31,7 @@ Public routes support 7 locales with prefix-free canonical English URLs:
 6. **Chinese (`zh`)** — `/zh/...`
 7. **Arabic (`ar`)** — `/ar/...` (`dir="rtl"`)
 
-`src/proxy.ts` rewrites prefix-free English paths to `/en/...`, permanently `301`-redirects `/en/...` to prefix-free paths, applies baseline security headers, and bypasses static/SEO endpoints (`/sitemap.xml`, `/robots.txt`, `/llms.txt`, `/manifest.webmanifest`, `/opengraph-image/`).
+`src/proxy.ts` rewrites prefix-free English paths to `/en/...`, permanently `301`-redirects `/en/...` to prefix-free paths, applies baseline security headers, and bypasses static/SEO endpoints (`/sitemap.xml`, `/sitemap/*`, `/robots.txt`, `/manifest.webmanifest`, `/opengraph-image/`).
 
 ## 3. Frontend Tool Rollout Schedule
 
